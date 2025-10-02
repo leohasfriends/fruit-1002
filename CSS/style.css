@@ -93,7 +93,7 @@
         /* 1. 遮罩: 確保文字清晰可見 */
         linear-gradient(rgba(0, 0, 0, 0.2), rgba(0, 0, 0, 0.2)), 
         /* 2. 圖片路徑: 從 CSS 資料夾退回一層 (..) 進入 Images 資料夾 */
-        url('../Images/harvest-7458975_1920-1.png') center center no-repeat;
+        url(/images/harvest-7458975_1920-1.png) center center no-repeat;
     
     /* 確保圖片滿版且居中 */
     background-size: cover;
